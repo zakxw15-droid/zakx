@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #0B1220;
+  --color-navy-2: #0F1A2E;
+  --color-deep-blue: #1D4ED8;
+  --color-light-blue: #38BDF8;
+  --color-red-accent: #DC2626;
+  --color-red-light: #EF4444;
+  --color-light-bg: #F8FAFC;
+  --color-text-dark: #111827;
+  --color-muted: #64748B;
+  --color-card-bg: #ffffff;
+  --color-card-border: #E2E8F0;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-light-bg);
+  color: var(--color-text-dark);
+  font-family: var(--font-sans);
+}
+
+@utility container-site {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 80rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+@media (width >= 40rem) {
+  .container-site {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+@media (width >= 64rem) {
+  .container-site {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@utility section-padding {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+@media (width >= 48rem) {
+  .section-padding {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+}
+
+@utility glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.5);
+}
+
+@utility glass-dark {
+  background: rgba(11, 18, 32, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@utility text-gradient {
+  background: linear-gradient(135deg, var(--color-deep-blue), var(--color-light-blue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@utility text-gradient-red {
+  background: linear-gradient(135deg, var(--color-red-accent), var(--color-red-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Grid pattern overlay */
+@utility bg-grid-pattern {
+  background-image:
+    linear-gradient(rgba(29, 78, 216, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 78, 216, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
